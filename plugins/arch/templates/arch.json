@@ -1,0 +1,29 @@
+{
+  "sessionRules": true,
+  "checkOnEdit": true,
+  "exclude": ["**/test/**", "**/testFixtures/**"],
+  "rules": [
+    {
+      "name": "domain-is-pure",
+      "paths": ["**/domain/**"],
+      "forbid": [
+        "org.springframework.",
+        "jakarta.persistence.",
+        "javax.persistence.",
+        "com.fasterxml.jackson.",
+        "*.adapter.*"
+      ],
+      "forbidCalls": [
+        "LocalDateTime.now(",
+        "LocalDate.now(",
+        "Instant.now(",
+        "System.currentTimeMillis("
+      ]
+    },
+    {
+      "name": "application-does-not-know-web",
+      "paths": ["**/application/**"],
+      "forbid": ["*.adapter.*", "*.web.*", "org.springframework.web."]
+    }
+  ]
+}

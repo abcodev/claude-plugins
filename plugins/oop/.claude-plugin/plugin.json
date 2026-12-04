@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "oop",
+  "version": "0.1.0",
+  "description": "Java·Kotlin 객체지향 설계 — 규칙·사전 설계·사후 리뷰. 저장소 중립.",
+  "author": {
+    "name": "abcodev",
+    "email": "ahhhaaah@gmail.com"
+  },
+  "keywords": [
+    "java",
+    "kotlin",
+    "oop",
+    "ddd",
+    "refactoring",
+    "code-review"
+  ]
+}

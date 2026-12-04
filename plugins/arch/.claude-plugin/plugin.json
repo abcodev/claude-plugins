@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "arch",
+  "version": "0.1.0",
+  "description": "Object-oriented and clean-architecture guardrails for Java/Kotlin backends: design before code, rules while coding, measured structure review, behavior-preserving refactoring. Keeps AI from over-building.",
+  "author": {
+    "name": "abcodev",
+    "email": "ahhhaaah@gmail.com"
+  },
+  "keywords": [
+    "java",
+    "kotlin",
+    "spring",
+    "oop",
+    "ddd",
+    "clean-architecture",
+    "hexagonal",
+    "code-review",
+    "refactoring"
+  ]
+}
